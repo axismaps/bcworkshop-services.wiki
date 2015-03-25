@@ -1,5 +1,3 @@
-1. Add id to set starting point
-
 Add `?id=xxx` at the end of the services url. When the map then loads, it focuses on the neighborhood that matches the id given.
 
 
