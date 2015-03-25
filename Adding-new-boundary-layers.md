@@ -1,3 +1,14 @@
-1. Reproject shapefile
+Follow the steps below to add new boundaries (such as new city boundaries) to the services map.
+
+**Note:** The boundaries must be in shapefile format for these steps to work.
+
+1. Reproject the shapefile into the WGS 84 projection (EPSG:4326)
 2. Use pgShapeLoader to upload to DB
-3. Add table name to JSON
+3. Add table name to JSON  
+3.1 Navigate to and open `bcworkshop-services/js/layers.js`  
+3.2 Add the new boundary to the list of layers. This needs to be in a very specific format. See following picture for an example.  
+3.3 JSON parameters:  
+`table` - This needs to be the exact name of the table in the database that was created by pgShapeLoader.  
+`name` - This can be any name you wish. This will be the name that goes in the layers control on the map.  
+`default` - **true** - layer shows on first load of map | **false** - layer does not show on first load but is in the layer control list  
+3.4 There needs to be a comma after all the object blocks (i.e. after each `}` ) except for the very last one.
