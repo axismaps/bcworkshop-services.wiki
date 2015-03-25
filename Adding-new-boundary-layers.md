@@ -1,6 +1,6 @@
 Follow the steps below to add new boundaries (such as new city boundaries) to the services map.
 
-**Note:** The boundaries must be in shapefile format for these steps to work.
+**Note:** The boundaries must be already in shapefile format for these steps to work.
 
 1. Reproject the shapefile into the WGS 84 projection (EPSG:4326)
 2. Use pgShapeLoader to upload to DB
