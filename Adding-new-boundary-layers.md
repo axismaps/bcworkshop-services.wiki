@@ -27,4 +27,5 @@ For example, change the Table to "dallas_city_limits" and the SRID to match the 
 `table` - This needs to be the exact name of the table in the database that was created by pgShapeLoader.  
 `name` - This can be any name you wish. This will be the name that goes in the layers control on the map.  
 `default` - **true** - layer shows on first load of map | **false** - layer does not show on first load but is in the layer control list  
-3.4 There needs to be a comma after all the object blocks (i.e. after each `}` ) except for the very last one.
+3.4 There needs to be a comma after all the object blocks (i.e. after each `}` ) except for the very last one.  
+![JSON format for new layer](images/new-layer-json.png)
