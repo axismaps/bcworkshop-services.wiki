@@ -19,8 +19,8 @@ Follow the steps below to add new boundaries (such as new city boundaries) to th
 ![Browse button for CRS](images/qgis4c.png)
 1.5.4 Find the `WGS 84` projection. It can be found in the "Coordinate reference systems of the world" under "Geographic Coordinate Systems" section (which is in alphabetical order)
 ![WGS84 projection](images/qgis4d.png)
-Click 'OK' once you have it selected.
-1.5.5 Click 'OK' to save the new Shape File
+Click 'OK' once you have it selected.  
+1.5.5 Click 'OK' to save the new Shape File  
 ![Saving new Shape file](images/qgis4e.png)
 ### 2. Use pgShapeLoader to upload to DB  
 2.1 Initial screen  
