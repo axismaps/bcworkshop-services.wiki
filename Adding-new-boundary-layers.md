@@ -53,19 +53,19 @@ Click OK when done
 
 2.7 Modify each field to match what is needed. Double-click on a field to edit it.  
 For example, change the Table to "dallas_city_limits" and the SRID to match the projection defined in Step 1 (should be 4326 for this database).  
-**NOTE** The SRID MUST BE CORRECT or it will not work.  
+**NOTE:** The SRID MUST BE CORRECT or it will not work.  
 ![Modifications](images/pgshapeuploader4b.png)  
 
 ### 3. Add table name to JSON  
 
-3.1 Navigate to and open `bcworkshop-services/js/layers.js`  
+3.1 Navigate to and open `bcworkshop-services/js/layers.js` with a text-editor.
 
-3.2 Add the new boundary to the list of layers. This needs to be in a very specific format. See following picture for an example.  
+3.2 Add the new boundary to the list of layers. This needs to be in a very specific format. See the following picture for an example.  
 
 3.3 JSON parameters:  
 `table` - This needs to be the exact name of the table in the database that was created by pgShapeLoader.  
-`name` - This can be any name you wish. This will be the name that goes in the layers control on the map.  
-`default` - **true** - layer shows on first load of map | **false** - layer does not show on first load but is in the layer control list  
+`name` - This can be any name you wish. This will be the name that displays in the layers control on the map.  
+`default` - **true** - layer shows on first load of map | **false** - layer does not show on first load but is still in the layer control list  
 
 3.4 There needs to be a comma after all the object blocks (i.e. after each `}` ) except for the very last one.  
 
