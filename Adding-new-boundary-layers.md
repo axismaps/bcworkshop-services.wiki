@@ -18,7 +18,7 @@ Click "Open" - Navigate and select your Shape file
 2.6 Import List  
 ![Import ready to go](images/pgshapeuploader4.png)
 2.7 Modify each field to match what is needed. Double-click on a field to edit it.  
-For example, change the Table to "dallas_city_limits"  
+For example, change the Table to "dallas_city_limits" and the SRID to match the projection defined in Step 1.  
 ![Modifications](images/pgshapeuploader4b.png)  
 ### 3. Add table name to JSON  
 3.1 Navigate to and open `bcworkshop-services/js/layers.js`  
