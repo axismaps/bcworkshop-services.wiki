@@ -14,9 +14,9 @@ Follow the steps below to add new boundaries (such as new city boundaries) to th
 1.4 Right click on the shape file in the layer menu and choose "Save As..."  
 ![layer - Save As](images/qgis3.png)  
 
-1.5 Layer Save menu  
+1.5 The Layer Save menu should now be open  
 
-1.5.1 Make sure the 'Format' is set to 'ESRI Shapefile'  
+1.5.1 Set the 'Format' to 'ESRI Shapefile' if it isn't already  
 ![Format to ESRI Shapefile](images/qgis4a.png)  
 
 1.5.2 Choose the location and title to save as  
@@ -39,7 +39,7 @@ Visit the [pgShapeLoader website](http://suite.opengeo.org/opengeo-docs/dataadmi
 2.1 Open pgShapeLoader. This is the initial screen. Click "View connection details..."   
 ![First screen for pgShapeLoader](images/pgshapeuploader1.png)   
 
-2.2 Import all the database connection details  
+2.2 Copy in all the database connection details  
 ![Connection Details](images/pgshapeuploader2.png)  
 Click OK when done
 
