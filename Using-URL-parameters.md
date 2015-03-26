@@ -4,9 +4,9 @@ Add `?id=xxx` at the end of the services url. When the map then loads, it focuse
 Example: `/bcworkshop-services/index.html?id=258`  
 Result on first load:
 
-**PUT PICTURE HERE**
+![Services with URL parameter](images/services-url-parameter.png)
 
 
 Compare with `bcworkshop-services/index.html` which is the default behavior.
 
-**PUT PICTURE HERE**
+![Services without URL parameter](images/services-without-url-parameter.png)
