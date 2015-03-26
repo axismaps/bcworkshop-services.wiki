@@ -10,7 +10,8 @@ Follow the steps below to add new boundaries (such as new city boundaries) to th
 1.3 The shape file should now be loaded and displaying onscreen.  
 1.4 Right click on the shape file in the layer menu and choose "Save As..."  
 ![layer - Save As](images/qgis3.png)  
-*1.5 Layer Save menu*  
+
+1.5 Layer Save menu  
 1.5.1 Make sure the 'Format' is set to 'ESRI Shapefile'  
 ![Format to ESRI Shapefile](images/qgis4a.png)  
 1.5.2 Choose the location and title to save as  
