@@ -48,7 +48,7 @@ Click OK when done
 2.5 Navigate and select your Shape file - either double-click or click "Open"  
 ![Select a Shape File](images/pgshapeuploader3.png)  
 
-2.6 Import List  
+2.6 pgShapeLoader now shows you the list of files to upload.  
 ![Import ready to go](images/pgshapeuploader4.png)  
 
 2.7 Modify each field to match what is needed. Double-click on a field to edit it.  
