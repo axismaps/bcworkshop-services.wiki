@@ -33,7 +33,7 @@ Click 'OK' once you have it selected.
 ![Saving new Shape file](images/qgis4e.png)
 
 ### 2. Use pgShapeLoader to upload to DB  
-(You can visit the [pgShapeLoader website](http://suite.opengeo.org/4.1/dataadmin/pgGettingStarted/pgshapeloader.html) for another tutorial)
+(Visit the [pgShapeLoader website](http://suite.opengeo.org/4.1/dataadmin/pgGettingStarted/pgshapeloader.html) for a more indepth tutorial)
 
 2.1 Initial screen. Click "View connection details..."   
 ![First screen for pgShapeLoader](images/pgshapeuploader1.png)   
