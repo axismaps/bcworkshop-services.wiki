@@ -6,7 +6,7 @@ Follow the steps below to add new boundaries (such as new city boundaries) to th
 ### 2. Use pgShapeLoader to upload to DB  
 2.1 Intro screen  
 ![First screen for pgShapeLoader](images/pgshapeuploader1.png)  
-Click "View connection details..."  
+Click "View connection details..."    
 2.2 Connection Details  
 ![Connection Details](images/pgshapeuploader2.png)  
 Import all the database connection details  
