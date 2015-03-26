@@ -33,6 +33,7 @@ Click 'OK' once you have it selected.
 ![Saving new Shape file](images/qgis4e.png)
 
 ### 2. Use pgShapeLoader to upload to DB  
+(You can visit the [pgShapeLoader website](http://suite.opengeo.org/4.1/dataadmin/pgGettingStarted/pgshapeloader.html) for another tutorial)
 
 2.1 Initial screen. Click "View connection details..."   
 ![First screen for pgShapeLoader](images/pgshapeuploader1.png)   
@@ -51,6 +52,7 @@ Click OK when done
 
 2.7 Modify each field to match what is needed. Double-click on a field to edit it.  
 For example, change the Table to "dallas_city_limits" and the SRID to match the projection defined in Step 1 (should be 4326 for this database).  
+**NOTE** The SRID MUST BE CORRECT or it will not work.  
 ![Modifications](images/pgshapeuploader4b.png)  
 
 ### 3. Add table name to JSON  
