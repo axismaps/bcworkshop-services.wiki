@@ -4,7 +4,7 @@ Follow the steps below to add new boundaries (such as new city boundaries) to th
 
 ### 1. Reproject the shapefile into the WGS 84 projection (EPSG:4326)  
 ### 2. Use pgShapeLoader to upload to DB  
-2.1 Intro screen  
+2.1 Initial screen  
 ![First screen for pgShapeLoader](images/pgshapeuploader1.png)  
 Click "View connection details..."    
 2.2 Connection Details  
