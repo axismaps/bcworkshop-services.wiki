@@ -2,8 +2,8 @@ Follow the steps below to add new boundaries (such as new city boundaries) to th
 
 **Note:** The boundaries must be already in shapefile format for these steps to work.
 
-1. Reproject the shapefile into the WGS 84 projection (EPSG:4326)  
-2. Use pgShapeLoader to upload to DB  
+### 1. Reproject the shapefile into the WGS 84 projection (EPSG:4326)  
+### 2. Use pgShapeLoader to upload to DB  
 2.1 Intro screen  
 ![First screen for pgShapeLoader](images/pgshapeuploader1.png)  
 Click "View connection details..."  
@@ -14,13 +14,13 @@ Import all the database connection details
 2.4 Back at the Main screen - Click "Add File"  
 2.5 Select a Shape File  
 ![Select a Shape File](images/pgshapeuploader3.png)  
-2.6 Click "Open" - Navigate and select your Shape file  
-2.7 Import List  
+Click "Open" - Navigate and select your Shape file  
+2.6 Import List  
 ![Import ready to go](images/pgshapeuploader4.png)
-2.8 Modify each field to match what is needed. Double-click on a field to edit it.  
-For example, change the Table to "dallas_city_limits"    
-![Modifications](images/pgshapeuploader4b.png)
-3. Add table name to JSON  
+2.7 Modify each field to match what is needed. Double-click on a field to edit it.  
+For example, change the Table to "dallas_city_limits"  
+![Modifications](images/pgshapeuploader4b.png)  
+### 3. Add table name to JSON  
 3.1 Navigate to and open `bcworkshop-services/js/layers.js`  
 3.2 Add the new boundary to the list of layers. This needs to be in a very specific format. See following picture for an example.  
 3.3 JSON parameters:  
