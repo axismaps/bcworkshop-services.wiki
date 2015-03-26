@@ -67,6 +67,9 @@ For example, change the Table to "dallas_city_limits" and the SRID to match the 
 `name` - This can be any name you wish. This will be the name that displays in the layers control on the map.  
 `default` - **true** - layer shows on first load of map | **false** - layer does not show on first load but is still in the layer control list  
 
-3.4 There needs to be a comma after all the object blocks (i.e. after each `}` ) except for the very last one.  
+3.4  
+- There needs to be a comma after all the object blocks (i.e. after each `}` ) except for the very last one.  
+- The table name and the name name should be enclosed in double-quotes.
+- True or false does not need to be quoted.
 
 ![JSON format for new layer](images/new-layer-json.png)
