@@ -34,21 +34,17 @@ Click 'OK' once you have it selected.
 
 ### 2. Use pgShapeLoader to upload to DB  
 
-2.1 Initial screen  
-Click "View connection details..."   
+2.1 Initial screen. Click "View connection details..."   
 ![First screen for pgShapeLoader](images/pgshapeuploader1.png)   
 
-2.2 Connection Details  
-Import all the database connection details  
+2.2 Import all the database connection details  
 ![Connection Details](images/pgshapeuploader2.png)  
+Click OK when done
 
-2.3 Click OK when done
+2.4 Back at the Initial screen - Click "Add File"  
 
-2.4 Back at the Main screen - Click "Add File"  
-
-2.5 Select a Shape File  
+2.5 Navigate and select your Shape file - either double-click or click "Open"  
 ![Select a Shape File](images/pgshapeuploader3.png)  
-Navigate and select your Shape file - either double-click or click "Open"  
 
 2.6 Import List  
 ![Import ready to go](images/pgshapeuploader4.png)  
