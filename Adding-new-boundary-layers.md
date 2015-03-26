@@ -69,7 +69,8 @@ For example, change the Table to "dallas_city_limits" and the SRID to match the 
 
 3.4  
 - There needs to be a comma after all the object blocks (i.e. after each `}` ) except for the very last one.  
-- The table value and the name value should be enclosed in double-quotes.
-- True or false does not need to be quoted.
+- `table`, `name`, and `default` should all be enclosed with double-quotes.
+- The table value and the name value should also be enclosed with double-quotes.
+- True or false do not need to be quoted.
 
 ![JSON format for new layer](images/new-layer-json.png)
