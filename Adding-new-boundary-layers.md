@@ -33,7 +33,8 @@ Click 'OK' once you have it selected.
 ![Saving new Shape file](images/qgis4e.png)
 
 ### 2. Use pgShapeLoader to upload to DB  
-(Visit the [pgShapeLoader website](http://suite.opengeo.org/4.1/dataadmin/pgGettingStarted/pgshapeloader.html) for a more indepth tutorial)
+This step requires the OpenGeo Suite which is free and can be found at their [website](http://boundlessgeo.com/solutions/opengeo-suite/download/). [Installation instructions are here](http://suite.opengeo.org/opengeo-docs/intro/installation/index.html).
+(Visit the [pgShapeLoader website](http://suite.opengeo.org/opengeo-docs/dataadmin/pgGettingStarted/pgshapeloader.html?highlight=pgshapeloader) for a more indepth tutorial)
 
 2.1 Initial screen. Click "View connection details..."   
 ![First screen for pgShapeLoader](images/pgshapeuploader1.png)   
