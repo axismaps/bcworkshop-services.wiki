@@ -14,9 +14,9 @@ Import all the database connection details
 2.4 Back at the Main screen - Click "Add File"  
 2.5 Select a Shape File  
 ![Select a Shape File](images/pgshapeuploader3.png)  
-Click "Open" - Navigate and select your Shape file  
+Navigate and select your Shape file - either double-click or click "Open"  
 2.6 Import List  
-![Import ready to go](images/pgshapeuploader4.png)
+![Import ready to go](images/pgshapeuploader4.png)  
 2.7 Modify each field to match what is needed. Double-click on a field to edit it.  
 For example, change the Table to "dallas_city_limits" and the SRID to match the projection defined in Step 1.  
 ![Modifications](images/pgshapeuploader4b.png)  
