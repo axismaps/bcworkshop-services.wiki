@@ -5,24 +5,33 @@ Follow the steps below to add new boundaries (such as new city boundaries) to th
 ### 1. Reproject the shapefile into the WGS 84 projection (EPSG:4326)  
 1.1 Load shapefile into QGIS using 'Add Vector Layer' on the sidebar  
 ![Add Vector Layer](images/qgis1.png)  
+
 1.2 Click on "Browse" on the Dataset line. Navigate and open the `.shp` file that is to be imported. Then click 'Open'  
 ![Adding a Dataset](images/qgis2.png)  
+
 1.3 The shape file should now be loaded and displaying onscreen.  
+
 1.4 Right click on the shape file in the layer menu and choose "Save As..."  
 ![layer - Save As](images/qgis3.png)  
 
 1.5 Layer Save menu  
+
 1.5.1 Make sure the 'Format' is set to 'ESRI Shapefile'  
 ![Format to ESRI Shapefile](images/qgis4a.png)  
+
 1.5.2 Choose the location and title to save as  
 ![Save as location](images/qgis4b.png)  
+
 1.5.3 Click the "Browse" button in the CRS section - This will allow you to find the correct projection to save the Shape file as.
 ![Browse button for CRS](images/qgis4c.png)
+
 1.5.4 Find the `WGS 84` projection. It can be found in the "Coordinate reference systems of the world" under "Geographic Coordinate Systems" section (which is in alphabetical order)
 ![WGS84 projection](images/qgis4d.png)
 Click 'OK' once you have it selected.  
+
 1.5.5 Click 'OK' to save the new Shape File  
 ![Saving new Shape file](images/qgis4e.png)
+
 ### 2. Use pgShapeLoader to upload to DB  
 2.1 Initial screen  
 ![First screen for pgShapeLoader](images/pgshapeuploader1.png)  
