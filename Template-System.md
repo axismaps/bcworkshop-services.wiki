@@ -88,8 +88,14 @@ Here's an example from the ACS table in the template:
 	],
 	"footer" : "</table></div>"
 }
+```
 
-> Multiple results no header / footer
+1. Unless you specifically want to group this block of content with the proceeding / following blocks, wrap it in a `<div>` element by making sure `<div>` is the first thing in the header and `</div>` is the last thing in the footer.
+2. Section headers should be in an `<h3>` element.
+3. The map has [FontAwesome](http://fortawesome.github.io/Font-Awesome/) built in and can be included anywhere (e.g., `<i class='fa fa-th-list'></i>`).
+4. Start and end `<table>` elements in the header / footer instead of in individual _format_ objects.
+
+> The template supports queries that return **multiple results** for a single neighborhood. **HOWEVER:** They will still be wrapped by a single header / footer instead of repeating for each result.
 
 ## ||data||
 1. _NULL_ values returned by the query will not display the 
