@@ -98,6 +98,9 @@ Here's an example from the ACS table in the template:
 > The template supports queries that return **multiple results** for a single neighborhood. **HOWEVER:** They will still be wrapped by a single header / footer instead of repeating for each result.
 
 ## Inserting ||data||
+The final piece of the template is taking the data returned by the query and wrapped by the header / footer and structuring it for display as a content block.
+
+See this example from the neighborhood organization section:
 
 ```js
 {
@@ -129,4 +132,8 @@ Here's an example from the ACS table in the template:
 }
 ```
 
-1. _NULL_ values returned by the query will not display the 
+1. When creating the content block, the query will replace the data returned by the query whenever it sees **||data||**.
+2. There can be multiple **||data||** strings in a single format to display the value multiple times (see the `mailto:` link).
+3. _NULL_ values returned by the query will **hide the entire format block**.
+4. Be sure to use single quotes (**'**) to define class names and link locations.
+5. Use `target='_blank'` in all links to make sure links open in new windows.
