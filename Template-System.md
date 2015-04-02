@@ -97,5 +97,36 @@ Here's an example from the ACS table in the template:
 
 > The template supports queries that return **multiple results** for a single neighborhood. **HOWEVER:** They will still be wrapped by a single header / footer instead of repeating for each result.
 
-## ||data||
+## Inserting ||data||
+
+```js
+{
+	"query" : "SELECT organizations.* FROM neighborhoods INNER JOIN organization_lookup ON neighborhoods.id = neighborhood INNER JOIN organizations ON organizations.id = organization",
+	"header" : "<div class='service'><h3><i class='fa fa-tree'></i> Organization</h3></div>",
+	"style" : [
+		{
+			"data" : "name",
+			"format" : "<h4>||data||</h4>"
+		},
+		{
+			"data" : "contact",
+			"format" : "<h5>Contact person:</h5><p>||data||</p>"
+		},
+		{
+			"data" : "email",
+			"format" : "<h5>Email:</h5><p><a href='mailto:||data||'>||data||</a></p>"
+		},
+		{
+			"data" : "phone",
+			"format" : "<h5>Phone:</h5><p>||data||</p>"
+		},
+		{
+			"data" : "url",
+			"format" : "<p><a href='http://||data||' target='_blank'>Website</a></p>"
+		}
+	],
+	"footer" : "</div>"
+}
+```
+
 1. _NULL_ values returned by the query will not display the 
