@@ -27,8 +27,12 @@ The block of code between **{** and **}** defines a single block of content in t
 - The _style_ object contains how the retrieved data will be formatted including the column name (_data_) and the HTML code to place around it (_format_).
 
 ## Query basics
-asdflkajsdf
+Each template section starts with a query that retrieves the data to be used in that block of content. When planning your query:
+1. Make sure you're selecting **ONLY** the data (attributes / columns) that will be used in the other parts of the template. Unnecessary columns (_especially_ geom) will slow things down.
+2. Ensure your query returns results for just a single neighborhood and test your query with ` WHERE neighborhoods.id = <id value>` appended to be sure (see note below).
+3. Multiple results for a neighborhood (e.g., neighborhood organizations) are supported and will display sequentially (but without header / footer).
 
+Here's an example showing the city council section in the template:
 ```js
 {
 	"query" : "SELECT council, councilper FROM neighborhoods INNER JOIN city_council ON ST_WITHIN( ST_CENTROID( neighborhoods.geom ), city_council.geom )",
@@ -50,5 +54,6 @@ asdflkajsdf
 > **IMPORTANT:** All queries in the template system will have ` WHERE neighborhoods.id = <id value>` appended to the end and **MUST be from or join the neighborhoods table**.
 
 ## Header / footer
+> Multiple results no header / footer
 
 ## ||data||
