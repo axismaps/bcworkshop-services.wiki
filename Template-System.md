@@ -27,6 +27,27 @@ The block of code between **{** and **}** defines a single block of content in t
 - The _style_ object contains how the retrieved data will be formatted including the column name (_data_) and the HTML code to place around it (_format_).
 
 ## Query basics
+asdflkajsdf
+
+```js
+{
+	"query" : "SELECT council, councilper FROM neighborhoods INNER JOIN city_council ON ST_WITHIN( ST_CENTROID( neighborhoods.geom ), city_council.geom )",
+	"header" : "<div><h3><i class='fa fa-info-circle'></i> Key Facts</h3><table>",
+	"style" : [
+		{
+			"data" : "council",
+			"format" : "<p><a href=\"http://dallascityhall.com/government/citycouncil/district||data||/Pages/default.aspx\"><b>City Council District ||data||</b></a></p>"
+		},
+		{
+			"data" : "councilper",
+			"format" : "<h5>Councilperson:</h5><p>||data||</p>"
+		}
+	],
+	"footer" : "</div>"
+}
+```
+
+> **IMPORTANT:** All queries in the template system will have ` WHERE neighborhoods.id = <id value>` appended to the end and **MUST be from or join the neighborhoods table**.
 
 ## Header / footer
 
