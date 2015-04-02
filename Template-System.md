@@ -33,10 +33,11 @@ Each template section starts with a query that retrieves the data to be used in 
 2. Ensure your query returns results for just a single neighborhood and test your query with ` WHERE neighborhoods.id = <id value>` appended to be sure (see note below).
 3. Multiple results for a neighborhood (e.g., neighborhood organizations) are supported and will display sequentially (but without header / footer).
 
+
 Here's an example showing the city council section in the template:
 ```js
 {
-	"query" : "SELECT council, councilper FROM neighborhoods INNER JOIN city_council ON ST_WITHIN( ST_CENTROID( neighborhoods.geom ), city_council.geom )",
+	"query" : "SELECT council, councilper FROM city_council INNER JOIN neighborhoods ON ST_WITHIN( ST_CENTROID( neighborhoods.geom ), city_council.geom )",
 	"header" : "<div><h3><i class='fa fa-info-circle'></i> Key Facts</h3><table>",
 	"style" : [
 		{
@@ -52,9 +53,21 @@ Here's an example showing the city council section in the template:
 }
 ```
 
+Breaking down the query:
+
+`SELECT council, councilper FROM city_council`: Selects just the **council** and **councilper** columns from the **city_council** table. Both of these attributes appear as **data** in the style object.
+
+`INNER JOIN neighborhoods ON`: The query must reference **neighborhoods** so it can be filtered based on it's neighborhood ID. Everything that follows `ON` defines how the two tables are matched.
+
+`ST_WITHIN( ST_CENTROID( neighborhoods.geom ), city_council.geom )`: This is the spatial query that matches neighborhoods with the council districts that fall within. It has two parts:
+
+1. `ST_CENTROID( neighborhoods.geom )` creates a point from the centroid (geographic center) of the neighborhood polygon.
+2. `ST_WITHIN( ..., city_council.geom )`: matches that newly created point with the city council district it falls _within_.
+
 > **IMPORTANT:** All queries in the template system will have ` WHERE neighborhoods.id = <id value>` appended to the end and **MUST be from or join the neighborhoods table**.
 
 ## Header / footer
+1. _NULL_ values returned by the query will not display the 
 > Multiple results no header / footer
 
 ## ||data||
