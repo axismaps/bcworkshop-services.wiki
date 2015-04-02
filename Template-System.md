@@ -28,6 +28,7 @@ The block of code between **{** and **}** defines a single block of content in t
 
 ## Query basics
 Each template section starts with a query that retrieves the data to be used in that block of content. When planning your query:
+
 1. Make sure you're selecting **ONLY** the data (attributes / columns) that will be used in the other parts of the template. Unnecessary columns (_especially_ geom) will slow things down.
 2. Ensure your query returns results for just a single neighborhood and test your query with ` WHERE neighborhoods.id = <id value>` appended to be sure (see note below).
 3. Multiple results for a neighborhood (e.g., neighborhood organizations) are supported and will display sequentially (but without header / footer).
