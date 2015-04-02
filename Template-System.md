@@ -62,12 +62,34 @@ Breaking down the query:
 `ST_WITHIN( ST_CENTROID( neighborhoods.geom ), city_council.geom )`: This is the spatial query that matches neighborhoods with the council districts that fall within. It has two parts:
 
 1. `ST_CENTROID( neighborhoods.geom )` creates a point from the centroid (geographic center) of the neighborhood polygon.
-2. `ST_WITHIN( ..., city_council.geom )`: matches that newly created point with the city council district it falls _within_.
+2. `ST_WITHIN( ..., city_council.geom )` matches that newly created point with the city council district it falls _within_.
 
 > **IMPORTANT:** All queries in the template system will have ` WHERE neighborhoods.id = <id value>` appended to the end and **MUST be from or join the neighborhoods table**.
 
 ## Header / footer
-1. _NULL_ values returned by the query will not display the 
+The header and footer sections allow you to define the code that wraps around _all_ the content returned by this section of the template.
+
+Here's an example from the ACS table in the template:
+
+```js
+{
+	"query" : "SELECT acs.* FROM acs INNER JOIN neighborhoods ON acs.id = neighborhoods.id",
+	"header" : "<div><h3><i class='fa fa-th-list'></i> Summary Stats</h3><table>",
+	"style" : [
+		{
+			"data" : "pop2013",
+			"format" : "<tr><td>Population</td><td>||data||</td></tr>"
+		},
+		{
+			"data" : "popdens2013",
+			"format" : "<tr><td>Population Density</td><td>||data||</td></tr>"
+		},
+		...
+	],
+	"footer" : "</table></div>"
+}
+
 > Multiple results no header / footer
 
 ## ||data||
+1. _NULL_ values returned by the query will not display the 
