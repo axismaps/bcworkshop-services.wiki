@@ -3,7 +3,7 @@ The sidebar in both the services and process map is controlled by a template sys
 2. Set the styling around the data to be displayed
 3. Insert the values returned by the query into the template
 
-The template is stored in **js/template/.js** and looks something like this:
+The template is stored in **js/template.js** and looks something like this:
 
 ```js
 var template = [
