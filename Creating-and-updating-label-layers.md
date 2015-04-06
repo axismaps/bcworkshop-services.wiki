@@ -9,23 +9,23 @@ Unfortunately the map rendering behind Mapbox isn't great at _simply_ placing la
 
 First, connect to the PostGIS database and load the table that you're going to be working with into QGIS.
 
-![](image)
+![](images/centroids-0.png)
 
 Next, generate polygon centroids (geographic center points) for the layer by going to **Vector -> Geometry Tools -> Polygon Centroids...**
 
-![](image2)
+![](images/centroids-1.png)
 
 Click close and view your results. You may notice that a few of the points are not in the _optimal_ position to convey the meaning of the labels. Centroids are generated automatically based on the 4-corner bounding box of a polygon and can often end up outside of the polygon entirely.
 
-![](image3)
+![](images/centroids-2.png)
 
 We'll want to edit the position of a few points to get them in the correct position to label. Click the **Edit** button (1) to start editing and then select the **Move Features** tool (2).
 
-![](image4)
+![](images/centroids-3.png)
 
 Then just click and drag the points until they're in your preferred position. When you're finished, click the **Edit** button again and be sure to save your edits.
 
-![](image5)
+![](images/centroids-4.png)
 
 ## Mapbox Studio
 
