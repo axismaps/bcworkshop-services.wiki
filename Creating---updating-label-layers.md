@@ -13,11 +13,22 @@ First, connect to the PostGIS database and load the table that you're going to b
 
 Next, generate polygon centroids (geographic center points) for the layer by going to **Vector -> Geometry Tools -> Polygon Centroids...**
 
-1[](image2)
+![](image2)
 
-1. Load polygons
-2. Create centroids
-3. Modify centroids
+Click close and view your results. You may notice that a few of the points are not in the _optimal_ position to convey the meaning of the labels. Centroids are generated automatically based on the 4-corner bounding box of a polygon and can often end up outside of the polygon entirely.
+
+![](image3)
+
+We'll want to edit the position of a few points to get them in the correct position to label. Click the **Edit** button (1) to start editing and then select the **Move Features** tool (2).
+
+![](image4)
+
+Then just click and drag the points until they're in your preferred position. When you're finished, click the **Edit** button again and be sure to save your edits.
+
+![](image5)
+
+## Mapbox Studio
+
 4. Load into Mapbox Studio
 5. Style and upload
 6. Update layers.js
