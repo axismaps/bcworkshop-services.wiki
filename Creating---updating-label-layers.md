@@ -9,7 +9,11 @@ Unfortunately the map rendering behind Mapbox isn't great at _simply_ placing la
 
 First, connect to the PostGIS database and load the table that you're going to be working with into QGIS.
 
+![](image)
 
+Next, generate polygon centroids (geographic center points) for the layer by going to **Vector -> Geometry Tools -> Polygon Centroids...**
+
+1[](image2)
 
 1. Load polygons
 2. Create centroids
