@@ -11,7 +11,7 @@ First, connect to the PostGIS database and load the table that you're going to b
 
 ![](images/centroids-0.png)
 
-Next, generate polygon centroids (geographic center points) for the layer by going to **Vector -> Geometry Tools -> Polygon Centroids...**
+Next, generate polygon centroids (geographic center points) for the layer by going to **Vector -> Geometry Tools -> Polygon Centroids...**. This process will create a shapefile so make sure you save it to a directory you can access later.
 
 ![](images/centroids-1.png)
 
@@ -28,6 +28,19 @@ Then just click and drag the points until they're in your preferred position. Wh
 ![](images/centroids-4.png)
 
 ## Mapbox Studio
+Mapbox Studio is where we will take the shapefile that we just created and render the map tiles that can be loaded into the map.
+
+The first step is to take the shapefile we created and turn it into a datasource that Mapbox Studio can work with. After opening the application, click on **Projects** (1), then **New project** (2).
+
+![](images/mapbox-0.png)
+
+Click on **Blank source** to create a new data source.
+
+![](images/mapbox-1.png)
+
+Click on **New layer** then click on **Browse** and select the shapefile you created in QGIS.
+
+
 
 4. Load into Mapbox Studio
 5. Style and upload
