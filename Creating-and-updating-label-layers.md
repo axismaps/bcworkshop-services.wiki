@@ -38,9 +38,40 @@ Click on **Blank source** to create a new data source.
 
 ![](images/mapbox-1.png)
 
-Click on **New layer** then click on **Browse** and select the shapefile you created in QGIS.
+Click on **New layer** then click on **Browse** and select the shapefile you created in QGIS. _You can use the magnifying glass tool to automatically zoom to the area of interest on the shapefile_. Click **Done** to save the datasource.
 
+![](images/mapbox-2.png)
 
+Click **Save** to save your source file then click **Settings**.  Give your datasource a meaningful name and description. Set the minzoom to **10** and the maxzoom to **16**.
+
+![](images/mapbox-3.png)
+
+Click **Save** again then click **Settings** again. Click **Upload to Mapbox** (1) to save your data online. Once the upload is complete, go back to settings and click **Create style from source** (2).
+
+![](images/mapbox-4.png)
+
+Paste this code in the style window:
+
+```
+#council_centroids {
+  text-name: [district];
+  text-face-name: 'Source Sans Pro Semibold';
+  text-size: 16px;
+  text-halo-radius: 2;
+}
+```
+
+Replace `#council_centroids` with the name of the layer and `district` with the name of the field to use for labeling. Also, delete the default `Map` block of code to create a transparent background.
+
+![](images/mapbox-5.png)
+
+Click settings and **Upload to Mapbox** and ensure the maxzoom is set to 22.
+
+![](images/mapbox-6.png)
+
+Copy the **Map ID** to use in the final step.
+
+![](images/mapbox-7.png)
 
 4. Load into Mapbox Studio
 5. Style and upload
