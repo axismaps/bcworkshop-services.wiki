@@ -52,7 +52,7 @@ Click **Save** again then click **Settings** again. Click **Upload to Mapbox** (
 
 Paste this code in the style window:
 
-```
+```css
 #council_centroids {
   text-name: [district];
   text-face-name: 'Source Sans Pro Semibold';
@@ -88,7 +88,7 @@ This block of code defines the _table_ that stores the data, the _name_ that dis
 
 We're going to add an additional line that tells the map to look for labels. Add a new line between `name` and `default` that looks like this:
 
-```json
+```
 "labels" : 'https://{s}.tiles.mapbox.com/v4/bcworkshop12.fd1a0343/{z}/{x}/{y}.png?access_token=' + accessToken,
 ```
 
