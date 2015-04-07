@@ -73,6 +73,27 @@ Copy the **Map ID** to use in the final step.
 
 ![](images/mapbox-7.png)
 
-4. Load into Mapbox Studio
-5. Style and upload
-6. Update layers.js
+## Updating Layers Definition
+The final step is to add the location of the tiles on Mapbox to the layer definition file that tells the map what to load. A single layer is defined like this:
+
+```json
+{
+	"table" : "city_council",
+	"name" : "City Council Districts",
+	"default": false
+}
+```
+
+This block of code defines the _table_ that stores the data, the _name_ that displays in the layer list, and whether the layer is loaded by _default_.
+
+We're going to add an additional line that tells the map to look for labels. Add a new line between `name` and `default` that looks like this:
+
+```json
+"labels" : 'https://{s}.tiles.mapbox.com/v4/bcworkshop12.fd1a0343/{z}/{x}/{y}.png?access_token=' + accessToken,
+```
+
+Replace `bcworkshop12.fd1a0343` with the **Map ID** created in Mapbox studio. The `accessToken` is our Mapbox token that is stored in the `tiles.js` file (not public on Github) but you can include it in this file.
+
+> **IMPORTANT:** Make sure this line ends in a comma to separate it from the next line below.
+
+Now when you load the layer in the map, the labels layer will be loaded as well.
