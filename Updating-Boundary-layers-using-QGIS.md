@@ -48,3 +48,27 @@ The polygons should now have a bunch of red `x's` on the border of each polygon 
 ![Adding a Dataset](images/qgis-featureattributes.png)  
 
 4.4 Click the **Toggle Editing** button once you are finished and **Save** the changes.
+
+#### Getting the area column
+For the neighborhoods shape file, you'll need to get the area filled in otherwise the layering of smaller polygons on bigger polygons will not work properly.
+
+4.5 Save the shape file as a temporary file using the steps detailed in [Section 1 of Adding a new Boundary layer](https://github.com/axismaps/bcworkshop-services/wiki/Adding-new-boundary-layers). The only thing to change is the projection. Save it into the `NAD83(NSRS2007) / Texas North (ftUS)` projection. You can use the filter bar to filter results quickly.
+
+![Adding a Dataset](images/qgis-nad83projection.png)  
+
+4.6 Open a new QGIS instance (click **New** on the toolbar or **Project** -> **New** on the menu) and open up the shape file you just created. This is to make sure QGIS is working with the new projection instead of the old.
+
+4.7 Right click on the layer in the **Layer Panel** and click **Open Attribute Table**. Click the **Field Calculator** button on the toolbar.
+
+![Adding a Dataset](images/qgis-openfc.png)  
+
+4.8 Check the **Update existing field** box and change the dropdown menu to **Area** (or equivalent).
+
+4.9 In the **Expression** box use the following formula:  
+`$area * 0.0000000358700643`
+
+![Adding a Dataset](images/qgis-fieldcalculator.png)  
+
+4.10 Click **Ok** and then click the **Toggle Editing** button on the toolbar (QGIS automatically goes into editing mode when updating a column like this), and **Save** changes.
+
+4.11 Save the shape file again back into the `WGS84` / `EPSG 4326` projection. This is the final file that will be uploaded to the database.
