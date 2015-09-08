@@ -81,7 +81,7 @@ This step changes the styling for **all** the boundary layers in the map (includ
 
 4.1 Navigate to and open `bcworkshop-services/js/init.js` with a text-editor.  
 
-4.2 Find roughly lines 99-100. It should look like:
+4.2 Find (roughly) lines 99-100. It should look like:
 
 ```javascript
     style : function( feature ) {
@@ -102,7 +102,7 @@ This step changes the styling for **all** the boundary layers in the map (includ
 `pointerEvents` - don't change, this tells the browser not to accept mouse clicks or touch events on this particular set of polygons
 
 4.4 Syntax  
-A couple of rules about the syntax to use when changes styles for the boundaries.  
+A couple of rules about the syntax to use when changing styles for the boundaries.  
 
 1. Each rule should be on it's own line, with a comma at the end.
 1b. The last rule (e.g. `pointerEvents : 'none'` in the above code) should not have a comma after it.
