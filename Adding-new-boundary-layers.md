@@ -74,3 +74,39 @@ For example, change the Table to "dallas_city_limits" and the SRID to match the 
 - True or false do not need to be quoted.
 
 ![JSON format for new layer](images/new-layer-json.png)
+
+### 4. Change the default styling for the boundary layers
+
+This step changes the styling for **all** the boundary layers in the map (including the zip codes, the school districts, etc..., but not the actual neighborhood boundaries).  
+
+4.1 Navigate to and open `bcworkshop-services/js/init.js` with a text-editor.  
+
+4.2 Find roughly lines 99-100. It should look like:
+
+```javascript
+    style : function( feature ) {
+      return {
+        color : '#ed2a24',
+        fillOpacity : 0,
+        pointerEvents : 'none'
+      };
+      }
+```
+
+4.3 Styling options
+`color `- changes the line color  
+`fillColor `- changes the fill (inside polygon lines) color  
+`opacity `- changes the opacity of the entire shape  
+`fillOpacity `- changes the opacity of the fill alone  
+`weight `- line thickness, 1 is default  
+`pointerEvents` - don't change, this tells the browser not to accept mouse clicks or touch events on this particular set of polygons
+
+4.4 Syntax
+A couple of rules about the syntax to use when changes styles for the boundaries.  
+
+1. Each rule should be on it's own line, with a comma at the end.
+1b. The last rule (e.g. `pointerEvents : 'none'` in the above code) should not have a comma after it.
+2. Each rule is defined as `[style name] : [style property]`. The colon is important.
+3. Colors should be in hexadecimal notation. Don't forget the `#` sign in front. They should also be quoted. Single or double quotes are fine, just use the same on both sides.
+4. Opacity is specified on a 0-1 scale. 0.5 being 50% transparent. No need for quotes around the number.
+5. Weight is the line thickness. Default is 1. No need for quotes around the number.
