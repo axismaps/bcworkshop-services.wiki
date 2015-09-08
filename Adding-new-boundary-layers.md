@@ -101,7 +101,7 @@ This step changes the styling for **all** the boundary layers in the map (includ
 `weight `- line thickness, 1 is default  
 `pointerEvents` - don't change, this tells the browser not to accept mouse clicks or touch events on this particular set of polygons
 
-4.4 Syntax
+4.4 Syntax  
 A couple of rules about the syntax to use when changes styles for the boundaries.  
 
 1. Each rule should be on it's own line, with a comma at the end.
