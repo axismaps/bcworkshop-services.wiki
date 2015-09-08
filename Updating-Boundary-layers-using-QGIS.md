@@ -31,4 +31,20 @@ The polygons should now have a bunch of red `x's` on the border of each polygon 
 
 3.3 Click and drag on any square to move it to a new location. The lines and square will turn blue to let you know you are modifying that node and those lines. `Ctrl-z` (or `Command-z` on a Mac) will undo the move if you need.
 
+![Adding a Dataset](images/qgis-editing.png)  
+
 3.4 Click the **Toggle Editing** tool to stop editing. It will ask you whether you want to save the changes to the shape file permanently. Click **Save** if you do, or click **Discard** if you want to revert all your changes from this edit session (a useful way to start over).
+
+### 4. Creating a new polygon
+4.1 Use the **Add Feature** tool in the **Digitizing** toolbar to add new Features.
+
+![Adding a Dataset](images/qgis-addfeature.png)  
+
+4.2 Draw the feature by clicking a series of points on the map. If you make a mistake, keep going and edit the node later (see Section 3 above). Right click to finish the polygon.
+
+4.3 After you finish the polygon, QGIS will ask you to fill in the feature attributes. You will only need to fill in those attributes that are not related to size/area/length etc... (e.g. in the below screen, only fill in the `OBJECTID` and `CITY` fields).  
+*Note:* You can find out what the other polygon's attributes are by right clicking the layer in the **Layer Panel** and clicking **Open Attribute Table**.  
+
+![Adding a Dataset](images/qgis-featureattributes.png)  
+
+4.4 Click the **Toggle Editing** button once you are finished and **Save** the changes.
