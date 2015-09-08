@@ -12,6 +12,8 @@
 
 2.2 Scroll down to the **OpenLayers Plugin** and click **Install plugin** on the bottom right.
 
+![Adding a Dataset](images/qgis-pluginsmanager.png)  
+
 2.3 After the plugin is installed, close the **Plugins manager** and click the **Web** -> **OpenLayers Plugin** -> **OpenStreetMap** -> **OpenStreetMap** menu item. OSM will now be a layer on the main map. You may need to reorder the layers so that the shape file can be seen. Do this by click-dragging and the layer name in the **layer panel** and dragging down or up as needed. Up is on top.
 
 ### 3. Editing polygons
