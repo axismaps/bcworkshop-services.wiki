@@ -95,8 +95,8 @@ This step changes the styling for **all** the boundary layers in the map (includ
 
 4.3 Styling options
 `color `- changes the line color  
-`fillColor `- changes the fill (inside polygon lines) color  
-`opacity `- changes the opacity of the entire shape  
+`fillColor `- changes the fill (inside polygon lines) color, if not specified, then defaults to same as `color`  
+`opacity `- changes the opacity of the line  
 `fillOpacity `- changes the opacity of the fill alone  
 `weight `- line thickness, 1 is default  
 `pointerEvents` - don't change, this tells the browser not to accept mouse clicks or touch events on this particular set of polygons
