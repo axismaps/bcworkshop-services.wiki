@@ -36,6 +36,8 @@ Click 'OK' once you have it selected.
 This step requires the OpenGeo Suite which is free and can be [downloaded from the website](http://boundlessgeo.com/solutions/opengeo-suite/download/). [Installation instructions are here](http://suite.opengeo.org/opengeo-docs/intro/installation/index.html).  
 Visit the [pgShapeLoader website](http://suite.opengeo.org/opengeo-docs/dataadmin/pgGettingStarted/pgshapeloader.html?highlight=pgshapeloader) for a more indepth tutorial on uploading shape files using pgShapeLoader.
 
+An alternative method of uploading data to the DB is by using QGIS's DB Manager Plugin. See the detailed instructions [here](http://docs.qgis.org/2.0/en/docs/training_manual/databases/db_manager.html#importing-data-into-a-database-with-db-manager). The DB Manager offers a range of options for working with spatial databases, including adding, importing/exporting tables and writing SQL and PostGIS queries. 
+
 2.1 Open pgShapeLoader. This is the initial screen. Click "View connection details..."   
 ![First screen for pgShapeLoader](images/pgshapeuploader1.png)   
 
