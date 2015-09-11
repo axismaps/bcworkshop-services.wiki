@@ -66,6 +66,6 @@ This is an example of a rule taken from the `roads` stylesheet in Mapbox Light:
       }
     }
 
-In other words, "Draw the lines in the `#roads`, `#tunnel`, and `#bridge` datasources when the `zoom` level is `<11`. Apply the `line-color` defined in the variable called `@road` using a `line-width` of `0.5`. If the `#road`, `#tunnel`, or `#bridge` `class` attribute equals the value `'motorway'` use a `line-width` of `1` instead."
+In other words... draw the lines in the `#roads`, `#tunnel`, and `#bridge` datasources when the `zoom` level is `<11`. Apply the `line-color` defined in the variable called `@road` using a `line-width` of `0.5`. If the `#road`, `#tunnel`, or `#bridge` `class` attribute equals the value `'motorway'` use a `line-width` of `1` instead.
 
 We can break this down into a few basic chunks helpful for learning Carto:
