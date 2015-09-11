@@ -2,16 +2,16 @@ By starting with a Mapbox style, it's easy to create a customized basemap by edi
 
 Look to Mapbox for more comprehensive set up, styling guides, and references:
 
-Get started with MapBox Studio
+Get started with MapBox Studio:
 <https://www.mapbox.com/guides/getting-started-studio/>
 
-Get stared with CartoCSS
+Get stared with CartoCSS:
 <https://www.mapbox.com/guides/getting-started-cartocss/#basic-cartoCSS>
 
-CartoCSS styling guide (lots of good practical stuff)
+CartoCSS styling guide (lots of good practical stuff):
 <https://www.mapbox.com/guides/cartocss-in-studio/>
 
-Carto Documentation (reference to all the properties)
+Carto Documentation (reference to all the properties):
 <https://github.com/mapbox/carto/blob/master/docs/latest.md>
 
 ## Grab a clean copy of Mapbox Light
@@ -33,7 +33,7 @@ Click the `Projects` tab and then click `+ New Project`. From the set of thumbna
 
 Save the project folder locally or to GitHub. No need to upload to Mapbox yet, as we still have a bunch of style changes to make.
  
-## Get familiarized with the Mapbox Studio interface
+## Get familiarized with Mapbox Studio
 
 There are lots of pieces here, but the most frequently used components are:
 
@@ -51,3 +51,21 @@ The X-Ray feature is also very useful for its ability to show all of your data a
 * Helpful when you want to style something seen on the map but don't know what it's called. Conversely, gives a sense of what data is available to style when invisible on the map.
 
 ![new_project](images/xray.png)
+
+## CartoCSS Super Basics
+
+This is an example of a rule taken from the `roads` stylesheet in Mapbox Light:
+
+    #road[zoom<11],
+    #tunnel[zoom<11],
+    #bridge[zoom<11] {
+        line-color: @road;
+        line-width: 0.5;
+      [class='motorway'] {
+        line-width: 1
+      }
+    }
+
+This says, "Draw the lines in the roads, tunnel, and bridge datasources when the zoom level is less than 11. Apply the line color defined in the variable called @road using a line width of 0.5. If the road, tunnel, or bridge class attribute has a value of "motorway" use a line width of 1 instead."
+
+We can break this down into a few basic chunks helpful for learning Carto:
