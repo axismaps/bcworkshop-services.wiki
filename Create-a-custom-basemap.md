@@ -27,7 +27,7 @@ Click the `Projects` tab and then click `+ New Project`. From the set of thumbna
 * The `Center` field sets the default lat/long and zoom level. Press to unlock, pan and zoom the map to Dallas, and then re-lock the button.
 * `Minzoom` and `Maxzoom` set the zoom range and can be set to their appropriate values.
 
-![new_project](images/settings.png)
+![settings](images/settings.png)
 
 #### Save As
 
@@ -43,14 +43,14 @@ There are lots of pieces here, but the most frequently used components are:
 
 The image below shows the three pieces and how they are connected. Here, the roads layer is referenced in the stylesheet with a series of style rules about how this data should be displayed on the map.
 
-![new_project](images/interface.png)
+![interface](images/interface.png)
 
 The X-Ray feature is also very useful for its ability to show all of your data as vectors.
 
 * Click features on the map to see their layer names and attributes.
 * Helpful when you want to style something seen on the map but don't know what it's called. Conversely, gives a sense of what data is available to style when invisible on the map.
 
-![new_project](images/xray.png)
+![xray](images/xray.png)
 
 ## CartoCSS Super Basics
 
