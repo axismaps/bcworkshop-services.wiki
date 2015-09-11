@@ -1,4 +1,18 @@
-By starting with a Mapbox style, it's easy to create a customized basemap. Once the custom style is uploaded to your Mapbox account, adding it to the BC Workshop map is a matter of editing one line of code. To follow along below, you'll need your Mapbox account credentials and the most recent version of [Mapbox Studio](https://www.mapbox.com/mapbox-studio/).
+By starting with a Mapbox style, it's easy to create a customized basemap by editing its CartoCSS. Once the custom style is uploaded to your Mapbox account, adding it to the BC Workshop map is a matter of changing one line of code. To follow along below and create a custom basemap with BC 'look' suited for the POP interactive map, you'll need your Mapbox account credentials and the most recent version of [Mapbox Studio](https://www.mapbox.com/mapbox-studio/).
+
+Look to Mapbox for more comprehensive set up, styling guides, and references:
+
+Get started with MapBox Studio
+https://www.mapbox.com/guides/getting-started-studio/
+
+Get stared with CartoCSS:
+https://www.mapbox.com/guides/getting-started-cartocss/#basic-cartoCSS
+
+CartoCSS styling guide (lots of good practical stuff)
+https://www.mapbox.com/guides/cartocss-in-studio/
+
+Carto Documentation (reference to all the properties):
+https://github.com/mapbox/carto/blob/master/docs/latest.md
 
 ## Grab a clean copy of Mapbox Light
 
@@ -20,7 +34,7 @@ Save the project folder locally or to GitHub. No need to upload to Mapbox yet, a
  
 ## Get familiarized with the Mapbox Studio interface
 
-There are lots of pieces here, but the main components you'll be looking at are:
+There are lots of pieces here, but the most frequently used components are:
 
 1. `Layers` are the data sources included with mapbox-streets-v5, presented in the stacking order that they appear on the map. Click a layer to see a description and list of attributes.
 1. `Style sheets` contain the rules that control the appearance of the map. Multiple sheets help to stay organized.
@@ -30,6 +44,9 @@ The image below shows the three pieces and how they are connected. Here, the roa
 
 ![new_project](images/interface.png)
 
+The X-Ray feature is also very useful for its ability to show all of your data as vectors.
 
+* Click features on the map to see their layer names and attributes.
+* Helpful when you want to style something seen on the map but don't know what it's called. Conversely, gives a sense of what data is available to style when invisible on the map.
 
-
+![new_project](images/xray.png)
