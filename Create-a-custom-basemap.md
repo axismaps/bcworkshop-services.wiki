@@ -22,9 +22,9 @@ Save the project folder locally or to GitHub. No need to upload to Mapbox yet, a
 
 There are lots of pieces here, but the main components you'll be looking at are:
 
-1) `Layers` are the data sources included with mapbox-streets-v5, presented in the stacking order that they appear on the map. Click a layer to see a description and list of attributes.
-2) `Style sheets` contain the rules that control the appearance of the map. Multiple sheets help to stay organized.
-3) `Map`. The map reflects the sources and style rules applied. When a change is made, hit save to see a preview of the results.
+1. `Layers` are the data sources included with mapbox-streets-v5, presented in the stacking order that they appear on the map. Click a layer to see a description and list of attributes.
+1. `Style sheets` contain the rules that control the appearance of the map. Multiple sheets help to stay organized.
+1. `Map`. The map reflects the sources and style rules applied. When a change is made, hit save to see a preview of the results.
 
 The image below shows the three pieces and how they are connected. Here, the roads layer is referenced in the stylesheet with a series of style rules about how this data should be displayed on the map.
 
