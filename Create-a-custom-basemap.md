@@ -3,24 +3,28 @@ By starting with a Mapbox style, it's easy to create a customized basemap by edi
 Look to Mapbox for more comprehensive set up, styling guides, and references:
 
 Get started with MapBox Studio
+
 https://www.mapbox.com/guides/getting-started-studio/
 
-Get stared with CartoCSS:
+Get stared with CartoCSS
+
 https://www.mapbox.com/guides/getting-started-cartocss/#basic-cartoCSS
 
 CartoCSS styling guide (lots of good practical stuff)
+
 https://www.mapbox.com/guides/cartocss-in-studio/
 
-Carto Documentation (reference to all the properties):
+Carto Documentation (reference to all the properties)
+
 https://github.com/mapbox/carto/blob/master/docs/latest.md
 
 ## Grab a clean copy of Mapbox Light
 
-1) Open Mapbox Studio, click the `Projects` tab and then click `+ New Project`. From the set of thumbnails showing the starter styles, choose `Mapbox Light`
+1. Open Mapbox Studio, click the `Projects` tab and then click `+ New Project`. From the set of thumbnails showing the starter styles, choose `Mapbox Light`
 
 ![new_project](images/new_project.png)
 
-2) Adjust a few of the project settings:
+2. Adjust a few of the project settings:
 
 * `Name` and `Description` fields are used when browsing and sharing your files online.
 * The `Center` field sets the default lat/long and zoom level. Press to unlock, pan and zoom the map to Dallas, and then re-lock the button.
@@ -28,7 +32,7 @@ https://github.com/mapbox/carto/blob/master/docs/latest.md
 
 ![new_project](images/settings.png)
 
-3) Save As
+3. Save As
 
 Save the project folder locally or to GitHub. No need to upload to Mapbox yet, as we still have a bunch of style changes to make.
  
