@@ -38,3 +38,10 @@ Scroll down the `labels` sheet to see how the basic text properties are used. `t
       text-face-name: @sans_bold;
     }
 ```
+
+* The new font is a bit hard to read at the default size. In the `#waterway_label`, `#poi_label`, and `#road_label` code blocks, increase the text sizes to `text-size: 11;`.
+
+* Cartographic convention says that water labels should mimic its flowing nature. Change all water labels to italic using `text-face-name: @sans_italic;`.
+
+* Change the color of all water labels to blue, using 
+
