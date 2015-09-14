@@ -33,10 +33,10 @@ Scroll down the `labels` sheet to see how the basic text properties are used. `t
 * Many of the label styles apply to certain columns of the data (e.g., `localrank`) using selectors (i.e., filters). However, it's possible to apply styles to individual labels this way, too. Strengthen the "Dallas" label by using:
 
 ```
-    [name='Dallas'] {
-      text-transform: uppercase;
-      text-face-name: @sans_bold;
-    }
+[name='Dallas'] {
+  text-transform: uppercase;
+  text-face-name: @sans_bold;
+}
 ```
 
 * The new font is a bit hard to read at the default size. In the `#waterway_label`, `#poi_label`, and `#road_label` code blocks, increase the text sizes to `text-size: 11;`.
