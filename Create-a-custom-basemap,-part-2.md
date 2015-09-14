@@ -22,9 +22,11 @@ The grayscale color palette is near the top of the sheet. Scroll down to see how
 
 * Notice how the green `#landuse_overlay` color is replaced at zoom 15 and above. Find this style rule and comment out that line using double forward slashes, like this: `//[zoom>=15] { polygon-fill:mix(@land,@fill4,95); }`
 
-* Finally, change the fonts defined in the variables at the top of the sheet `@sans: 'PT Sans Regular';` `@sans_bold: 'PT Sans Bold';` `@sans_italic: 'PT Sans Italic';` `@sans_bolditalic: 'PT Sans Bold Italic';`
+* Next, change the fonts defined in the variables at the top of the sheet `@sans: 'PT Sans Regular';` `@sans_bold: 'PT Sans Bold';` `@sans_italic: 'PT Sans Italic';` `@sans_bolditalic: 'PT Sans Bold Italic';`
 
-We will edit label styles in the next section. Look in the fonts tab in Mapbox Studio to see a list of the fonts that Mapbox has on hand. Uploading your own fonts is possible, but because `tm2` upload size is a limitation, font files must be kept small.
+>We will edit label styles in the next section. Look in the fonts tab in Mapbox Studio to see a list of the fonts >that Mapbox has on hand. Uploading your own fonts is possible, but because `tm2` upload size is a limitation, font >files must be kept small.
+
+*
 
 ## Labels
 
@@ -56,7 +58,7 @@ Scroll down the `labels` sheet to see how the basic text properties are used. Be
 
 ## Roads
 
-In the roads stylesheet, notice how CartoCSS attachments are used to stack road styles on top of each other. This creates a "fill" color for the interior of roads as well as a "case" that appears as a road border or edge. We'll leave most of these styles alone, but adjust the color and width of some roads to make them more visible.
+In the roads stylesheet, notice how CartoCSS attachments are used to stack road styles on top of each other. This creates a "fill" color for the interior of roads as well as a "case" that appears as a road border or edge. We'll leave most of these styles alone but adjust the color and width of some roads to make them more visible.
 
 * To help the roads stand out better, darken the case color using `line-color: darken(@land, 8%);`
 
