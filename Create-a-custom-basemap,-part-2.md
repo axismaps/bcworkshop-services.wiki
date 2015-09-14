@@ -28,7 +28,7 @@ We will edit label styles in the next section. Look in the fonts tab in Mapbox S
 
 ## Labels
 
-Scroll down the `labels` sheet to see how the basic text properties are used. `text-name` and `text-face-name` must be defined, whereas other text properties are symbolized with defaults.
+Scroll down the `labels` sheet to see how the basic text properties are used. Below, we'll change the color, size, and font style of some of the map labels.
 
 * Many of the label styles apply to certain columns of the data (e.g., `localrank`) using selectors (i.e., filters). However, it's possible to apply styles to individual labels this way, too. Strengthen the "Dallas" label by using:
 
@@ -54,3 +54,35 @@ Scroll down the `labels` sheet to see how the basic text properties are used. `t
   }
 ```
 
+## Roads
+
+In the roads stylesheet, notice how CartoCSS attachments are used to stack road styles on top of each other. This creates a "fill" color for the interior of roads as well as a "case" that appears as a road border or edge. We'll leave most of these styles alone, but adjust the color and width of some roads to make them more visible.
+
+* To help the roads stand out better, darken the case color using `line-color: darken(@land, 8%);`
+
+* In addition, widen the roads within the `street` and `street_limited` classes. Until they are wider, the darker casing actually pushes them closer to the background color.
+
+```
+[class='street'],
+    [class='street_limited'] {
+      [zoom>=13] { line-width: 1.0 }
+      [zoom>=14] { line-width: 1.5; }
+      [zoom>=15] { line-width: 2.0; }
+      [zoom>=16] { line-width: 3.0; }
+      [zoom>=17] { line-width: 3.5; }
+      [zoom>=18] { line-width: 4.5; }
+    }
+```
+
+* Similarly, widen the casings:
+
+```
+[class='street'],
+    [class='street_limited'] {
+      [zoom>=14] { line-width: 1.5 + @case; }
+      [zoom>=15] { line-width: 2.0 + @case; }
+      [zoom>=16] { line-width: 3.0 + @case; }
+      [zoom>=17] { line-width: 3.5 + @case; }
+      [zoom>=18] { line-width: 4.5 + @case; }
+    }
+``` 
