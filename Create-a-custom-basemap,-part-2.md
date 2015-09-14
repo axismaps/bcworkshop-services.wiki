@@ -4,18 +4,22 @@ Now that we know the basics of Mapbox and CartoCSS, we will move on to editing t
 
 ##Style
 
-Tab to the `style` CartoCSS stylesheet. Here we're going to add some muted colors, new fonts that correspond to the map interface, and a subtle map texture to the map background.
+Tab to the `style` CartoCSS stylesheet. Here we're going to add some subtle color, add new fonts that correspond to those used in the map interface, and add a faint texture to the map background.
 
-The color palette is near the top of the sheet. Scroll down the sheet and see how they are used, often by mixing them together. Search using `Command+F` on a variable name to see exactly where it is applied.
+The grayscale color palette is near the top of the sheet. Scroll down to see how it is used, often by mixing colors together. Search using `Command+F` on a color variable name to see exactly where it is applied. Test the effects by quickly applying a dummy color, then follow the edits below:
 
-* `@fill4` is mixed with other colors in the `#landuse` and `#landuse_overlay` styles and in the shadow in the `#water` style. Change it to light blue `#b1c67d`
+* `@fill4` is mixed with other colors in the `#landuse` and `#landuse_overlay` styles as well as in the shadow in the `#water` style. Change the value to light blue `#b1c67d`
 
 * Add a new green color for natural areas `@natural: #84b400;`
 
-* Apply the `@natural` color to `#landuse_overlay` with `polygon-fill: mix(@land,@natural,80%);`
+* Apply the `@natural` color to `#landuse_overlay` by using `polygon-fill: mix(@land,@natural,80%);`
 
 * Strengthen the text color a bit by changing it to `@text: #666;`
 
-* The color for `#water` is actually made of two polygons on top of each other using attachments. Change the color of the lower polygon called `::shadow` to `polygon-fill: @fill4;`. This will make water features stand out better.
+* The color for `#water` is actually made of two polygons on top of each other using attachments. Change the fill color of the lower polygon called `::shadow` to `polygon-fill: @fill4;`. This will make water features stand out better.
 
-* Notice how we lose the `#landuse_overlay` color at zoom 15 and above. Find this style rule and comment the line out with double forward slashes, like this: `//[zoom>=15] { polygon-fill:mix(@land,@fill4,95); }`
+* Sample the new water color from the map to use in the `@water` variable. This will match the color of rivers, canals, and streams to the color of other water: `@water: #c3d4e1;`
+
+* Notice how the green `#landuse_overlay` color is replaced at zoom 15 and above. Find this style rule and comment out that line using double forward slashes, like this: `//[zoom>=15] { polygon-fill:mix(@land,@fill4,95); }`
+
+* Finally, change the fonts defined in the font variables at the top of the sheet. We will edit label styles in the next section. Look in the fonts tab in Mapbox Studio to see a list of the fonts that Mapbox has on hand. Uploading your own fonts is possible, but because `tm2` file size is a limitation, font files must be kept small.
