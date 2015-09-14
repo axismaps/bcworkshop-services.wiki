@@ -1,4 +1,4 @@
-By starting with a Mapbox style, it's easy to create a customized basemap by editing its CartoCSS. Once the custom style is uploaded to your Mapbox account, adding it to the BC Workshop map is a matter of changing one line of code. To follow along below and create a custom basemap with BC 'look' suited for the POP interactive map, you'll need your Mapbox account credentials and the most recent version of [Mapbox Studio](https://www.mapbox.com/mapbox-studio/).
+Start with a Mapbox style and edit the CartoCSS to create a customized basemap. Upload to your Mapbox account and change one line of code to add it to the BC Workshop map. Follow along below to create a custom basemap with a BC 'look' suited for the POP interactive maps. You'll need Mapbox account credentials and the most recent version of [Mapbox Studio](https://www.mapbox.com/mapbox-studio/).
 
 Look to Mapbox for more comprehensive set up, styling guides, and references:
 
@@ -54,7 +54,7 @@ The X-Ray feature is also very useful for its ability to show all of your data a
 
 ## CartoCSS Super Basics
 
-This is an example of a rule taken from the `roads` stylesheet in Mapbox Light:
+This is an example of some Carto taken from the `roads` stylesheet in Mapbox Light:
 
     #road[zoom<11],
     #tunnel[zoom<11],
@@ -66,6 +66,14 @@ This is an example of a rule taken from the `roads` stylesheet in Mapbox Light:
       }
     }
 
-In other words... draw the lines in the `#roads`, `#tunnel`, and `#bridge` datasources when the `zoom` level is `<11`. Apply the `line-color` defined in the variable called `@road` using a `line-width` of `0.5`. If the `#road`, `#tunnel`, or `#bridge` `class` attribute equals the value `'motorway'` use a `line-width` of `1` instead.
+In other words... draw the lines in the `roads`, `tunnel`, and `bridge` datasources when the `zoom` level is `<11`. Apply the `line-color` defined in the variable called `@road` using a `line-width` of `0.5`. If the `road`, `tunnel`, or `bridge` `class` attribute equals the value of `motorway` use a `line-width` of `1` instead.
 
-We can break this down into a few basic chunks helpful for learning Carto:
+Some of the key pieces of Carto syntax are also represented:
+
+* **ids** are used to reference layers. Use the pound symbol, for example `#road`, `#tunnel`.
+* **selectors** are like filters. Use square brackets, for example `[zoom<11]`, `[class="motorway"]`.
+* **properties and values** define styles. Properties end with a colon, for example `line-width:`, while values end with a semicolon like `0.5;`.
+* **variables** represent a value that can be referenced anywhere. Begin with the `@` symbol and append any name, for example, `@road: #fff;`
+
+ 
+
