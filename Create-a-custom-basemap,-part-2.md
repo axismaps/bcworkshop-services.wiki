@@ -4,7 +4,9 @@ Now that we know the basics of Mapbox and CartoCSS, we will move on to editing t
 
 ##Style
 
-Tab to the `style` CartoCSS stylesheet. Here we're going to add some subtle color, add new fonts that correspond to those used in the map interface, and add a faint texture to the map background.
+Tab to the `style` CartoCSS stylesheet. Here we're going to add some subtle color, add new fonts that correspond to those used in the map interface, add a building shadow for a slight 3D effect, and add a faint texture to the map background.
+
+####Colors
 
 The grayscale color palette is near the top of the sheet. Scroll down to see how it is used, often by mixing colors together. Search using `Command+F` on a color variable name to see exactly where it is applied. Test the effects by quickly applying a dummy color, then follow the edits below:
 
@@ -22,11 +24,46 @@ The grayscale color palette is near the top of the sheet. Scroll down to see how
 
 * Notice how the green `#landuse_overlay` color is replaced at zoom 15 and above. Find this style rule and comment out that line using double forward slashes, like this: `//[zoom>=15] { polygon-fill:mix(@land,@fill4,95); }`
 
+* Change the building color across all zoom levels, using `polygon-fill: @land;`. Eventually, the background will be darker and buildings will reverse out and be more visible.
+
+* Additionally, add a border and border color to the buildings, with `line-color: @fill2;` and `line-width: 0.5;`.
+
+####Fonts
+
 * Next, change the fonts defined in the variables at the top of the sheet `@sans: 'PT Sans Regular';` `@sans_bold: 'PT Sans Bold';` `@sans_italic: 'PT Sans Italic';` `@sans_bolditalic: 'PT Sans Bold Italic';`
 
->We will edit label styles in the next section. Look in the fonts tab in Mapbox Studio to see a list of the fonts >that Mapbox has on hand. Uploading your own fonts is possible, but because `tm2` upload size is a limitation, font >files must be kept small.
+>We will edit label styles in the next section. Look in the fonts tab in Mapbox Studio to see a list of the fonts that Mapbox has on hand. Uploading your own fonts is possible, but because `tm2` upload size is a limitation, font files must be kept small.
 
-*
+####Buildings shadow
+
+* To create the shadow, we will style a duplicate of the buildings layer by making an attachment. Then, we will offset the attachment with a transformation. Be sure the attachment is higher in the stylesheet, which is read from top to bottom.
+
+```
+#building::offset {
+    polygon-fill: mix(@fill3,@land,50);
+    polygon-opacity: 0.3;
+    polygon-geometry-transform: translate(2,2);
+}
+```
+
+####Background texture
+
+The texture is an image file that is repeated through any layer it is applied to, including the `map` layer. Graphically speaking, its only purpose is to break up large flat areas of the map and add some visual interest.
+
+* First, add the image to a new folder called `img` inside your `tm2` style folder. We will reference that image in the stylesheet as follows:
+
+```
+background-image: url("img/PolarGranite.jpg");
+background-image-opacity: 0.3;
+```
+
+* We can add the texture to other polygons on the map as well, such as all of the land features. This time we will use the property `polygon-pattern-file` instead because we're applying it to a data layer as opposed to the map layer.
+
+```
+polygon-pattern-file: url("img/PolarGranite.jpg");
+polygon-pattern-opacity: 0.3;
+polygon-pattern-comp-op: multiply;
+```
 
 ## Labels
 
@@ -87,4 +124,14 @@ In the roads stylesheet, notice how CartoCSS attachments are used to stack road 
       [zoom>=17] { line-width: 3.5 + @case; }
       [zoom>=18] { line-width: 4.5 + @case; }
     }
-``` 
+```
+
+## Final touches
+
+* Darken landuse areas so they are distinguishable on the new background by using `polygon-fill: mix(@land,@fill3,85);`
+
+* Move the landuse `[class='pitch']` with the other green colored landuse classes
+
+* Comment out landuse `[class='sand'] or give it a new color.
+
+* Darken aeroway lines (which are selected with `['mapnik::geometry_type'=2]`) across all zoom levels, with something like this `line-color: mix(@fill3,@land,50);`
