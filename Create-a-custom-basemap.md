@@ -74,6 +74,5 @@ Some of the key pieces of Carto syntax are also represented:
 * **selectors** are like filters. Use square brackets, for example `[zoom<11]`, `[class="motorway"]`.
 * **properties and values** define styles. Properties end with a colon, for example `line-width:`, while values end with a semicolon like `0.5;`.
 * **variables** represent a value that can be referenced anywhere. Begin with the `@` symbol and append any name, for example, `@road: #fff;`
-
- 
+*  **attachements** (not shown above) allow more than one rule to be applied without being overwritten. Use a double colon, for example, `#road::fill`.
 
