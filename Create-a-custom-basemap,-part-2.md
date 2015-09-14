@@ -18,7 +18,7 @@ The grayscale color palette is near the top of the sheet. Scroll down to see how
 
 * The color for `#water` is actually made of two polygons on top of each other using attachments. Change the fill color of the lower polygon called `::shadow` to `polygon-fill: @fill4;`. This will make water features stand out better.
 
-* Sample the new water color from the map to use in the `@water` variable. This will match the color of rivers, canals, and streams to the color of other water: `@water: #c3d4e1;`
+* We no longer need to sample the `@water` color because there is no color mixing. Replace any occurrence of `@water` with `@fill4` to match rivers, canals, and streams (and text-halos) to the color of other water.
 
 * Notice how the green `#landuse_overlay` color is replaced at zoom 15 and above. Find this style rule and comment out that line using double forward slashes, like this: `//[zoom>=15] { polygon-fill:mix(@land,@fill4,95); }`
 
@@ -41,7 +41,16 @@ Scroll down the `labels` sheet to see how the basic text properties are used. `t
 
 * The new font is a bit hard to read at the default size. In the `#waterway_label`, `#poi_label`, and `#road_label` code blocks, increase the text sizes to `text-size: 11;`.
 
-* Cartographic convention says that water labels should mimic its flowing nature. Change all water labels to italic using `text-face-name: @sans_italic;`.
+* Cartographic convention says that water labels should mimic the flowing nature of water. Change all water labels to italic using `text-face-name: @sans_italic;`.
 
-* Change the color of all water labels to blue, using 
+* Change the color of all water labels to blue, using a darkened version of the water fill color `text-fill: darken(@fill4, 35%);`
+
+* Similarly, change the color of park labels to green. This requires singling out the `park` features with a selector, like this:
+
+```
+[maki='park'][scalerank<=2]{
+    text-halo-fill: mix(@land,@natural,90%);
+    text-fill: mix(@fill3,@natural,70%);
+  }
+```
 
