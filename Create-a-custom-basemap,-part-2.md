@@ -18,4 +18,4 @@ The color palette is near the top of the sheet. Scroll down the sheet and see ho
 
 * The color for `#water` is actually made of two polygons on top of each other using attachments. Change the color of the lower polygon called `::shadow` to `polygon-fill: @fill4;`. This will make water features stand out better.
 
-* Notice how we lose the `#landuse_overlay` color at zoom 15 and above. Find this style rule and comment it out, like this: `//[zoom>=15] { polygon-fill:mix(@land,@fill4,95); }`
+* Notice how we lose the `#landuse_overlay` color at zoom 15 and above. Find this style rule and comment the line out with double forward slashes, like this: `//[zoom>=15] { polygon-fill:mix(@land,@fill4,95); }`
