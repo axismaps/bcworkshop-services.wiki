@@ -30,7 +30,7 @@ We will edit label styles in the next section. Look in the fonts tab in Mapbox S
 
 Scroll down the `labels` sheet to see how the basic text properties are used. `text-name` and `text-face-name` must be defined, whereas other text properties are symbolized with defaults.
 
-* Many of the label styles apply to certain columns of the data (e.g., `localrank`) using selectors (i.e., filters). However, it's possible to apply styles to individual labels this way, too. Strengthen the "Dallas" label by using
+* Many of the label styles apply to certain columns of the data (e.g., `localrank`) using selectors (i.e., filters). However, it's possible to apply styles to individual labels this way, too. Strengthen the "Dallas" label by using:
 
     [name='Dallas'] {
         text-transform: uppercase;
