@@ -32,7 +32,9 @@ Scroll down the `labels` sheet to see how the basic text properties are used. `t
 
 * Many of the label styles apply to certain columns of the data (e.g., `localrank`) using selectors (i.e., filters). However, it's possible to apply styles to individual labels this way, too. Strengthen the "Dallas" label by using:
 
+```
     [name='Dallas'] {
       text-transform: uppercase;
       text-face-name: @sans_bold;
     }
+```
