@@ -1,7 +1,5 @@
 Now that we know the basics of Mapbox and CartoCSS, we will move on to editing the style sheets to create our custom style. When finished, we will upload the style to Mapbox, edit the map id in our `tiles.js` file, and preview the results in the POP neighborhood services map.
 
-[insert image of final basemap in the services UI]
-
 ##style.mss
 
 Tab to the `style` CartoCSS stylesheet. Here we're going to add some subtle color, add new fonts that correspond to those used in the map interface, add a building shadow for a slight 3D effect, and add a faint texture to the map background.
@@ -135,6 +133,8 @@ In the roads stylesheet, notice how CartoCSS attachments are used to stack road 
 * Comment out landuse `[class='sand'] or give it a new color.
 
 * Darken aeroway lines (which are selected with `['mapnik::geometry_type'=2]`) across all zoom levels, with something like this `line-color: mix(@fill3,@land,50);`
+
+* Add more street labels at the high zoom levels by reducing the length value of the line segments: `#road_label[len>500][zoom>=16], #road_label[zoom>=17]`.
 
 ## Upload and test
 
