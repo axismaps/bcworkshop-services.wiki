@@ -13,7 +13,7 @@ Follow the steps below to add new boundaries (such as new city boundaries) to th
 
 1.4 Right click on the shape file in the layer menu and choose "Save As..."
 
->Double-clicking on the layer name will open the layer properties. The General tab displays the Coordinate Reference System (CRS) of the file. QGIS may not recognize all CRSs. However, the associated .prj file will define the CRS. Open this file in a text editor to see the defined projection if QGIS cannot read it.
+>Double-clicking on the layer name will open the layer properties. The General tab displays the Coordinate Reference System (CRS) of the file. QGIS may not recognize all CRSs. However, an associated .prj file will define the CRS. Open it in a text editor to see the defined projection.
 
 ![layer - Save As](images/qgis3.png)  
 
