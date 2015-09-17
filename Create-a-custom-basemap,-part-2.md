@@ -2,7 +2,7 @@ Now that we know the basics of Mapbox and CartoCSS, we will move on to editing t
 
 ##style.mss
 
-Tab to the `style` CartoCSS stylesheet. Here we're going to add some subtle color, add new fonts that correspond to those used in the map interface, add a building shadow for a slight 3D effect, and add a faint texture to the map background.
+Tab to the `style` CartoCSS stylesheet. Here we're going to add some subtle **color**, add new **fonts** that correspond to those used in the map interface, add a **building shadow** for a slight 3D effect, and add a faint **texture** to the map background.
 
 ####Colors
 
@@ -65,7 +65,7 @@ polygon-pattern-comp-op: multiply;
 
 ##labels.mss
 
-Scroll down the `labels` sheet to see how the basic text properties are used. Below, we'll change the color, size, and font style of some of the map labels.
+Scroll down the `labels` sheet to see how the basic text properties are used. Below, we'll change the **color, size, and font style** of some of the map labels.
 
 * Many of the label styles apply to certain columns of the data (e.g., `localrank`) using selectors (i.e., filters). However, it's possible to apply styles to individual labels this way, too. Strengthen the "Dallas" label by using:
 
@@ -93,7 +93,7 @@ Scroll down the `labels` sheet to see how the basic text properties are used. Be
 
 ##roads.mss
 
-In the roads stylesheet, notice how CartoCSS attachments are used to stack road styles on top of each other. This creates a "fill" color for the interior of roads as well as a "case" that appears as a road border or edge. We'll leave most of these styles alone but adjust the color and width of some roads to make them more visible.
+In the roads stylesheet, notice how CartoCSS attachments are used to stack road styles on top of each other. This creates a **"fill" color** for the interior of roads as well as a **"case"** that appears as a road border or edge. We'll leave most of these styles alone but adjust the **color and width** of some roads to make them more visible.
 
 * To help the roads stand out better, darken the case color using `line-color: darken(@land, 8%);`
 
